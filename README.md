@@ -38,7 +38,7 @@ Plug it into Cursor, Claude Desktop, VS Code, or any MCP-compatible coding agent
 ### Build from source
 
 ```bash
-git clone https://github.com/<your-username>/grok-mcp-server.git
+git clone https://github.com/rm-rf-enjoyer163/grok-mcp-server.git
 cd grok-mcp-server
 npm install
 npm run build

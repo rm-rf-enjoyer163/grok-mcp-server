@@ -4,6 +4,14 @@
   "description": "Lightweight Model Context Protocol (MCP) server for xAI Grok: Responses API, live X/Web search, code review, and Grok Imagine 2.0.",
   "type": "module",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rm-rf-enjoyer163/grok-mcp-server.git"
+  },
+  "homepage": "https://github.com/rm-rf-enjoyer163/grok-mcp-server#readme",
+  "bugs": {
+    "url": "https://github.com/rm-rf-enjoyer163/grok-mcp-server/issues"
+  },
   "bin": {
     "grok-mcp": "./dist/index.js"
   },
