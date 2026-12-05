@@ -1,8 +1,14 @@
 # grok-mcp-server
 
+[![CI](https://github.com/rm-rf-enjoyer163/grok-mcp-server/actions/workflows/ci.yml/badge.svg)](https://github.com/rm-rf-enjoyer163/grok-mcp-server/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/rm-rf-enjoyer163/grok-mcp-server?color=111111&label=release)](https://github.com/rm-rf-enjoyer163/grok-mcp-server/releases)
+[![License: MIT](https://img.shields.io/badge/license-MIT-111111.svg)](LICENSE)
+
 A lightweight [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server for **xAI Grok**, built on xAI's `/v1/responses` API and `grok-imagine-image-2.0`.
 
 Plug it into Cursor, Claude Desktop, VS Code, or any MCP-compatible coding agent to run live X/Web searches, get second-opinion code reviews, and generate local image assets directly from your editor.
+
+![grok-mcp-server demo](docs/demo.gif)
 
 ## Features
 

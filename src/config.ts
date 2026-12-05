@@ -8,7 +8,7 @@ export interface GrokServerConfig {
 }
 
 export const SERVER_NAME = "grok-mcp-server";
-export const SERVER_VERSION = "0.1.0";
+export const SERVER_VERSION = "1.0.0";
 
 const DEFAULT_BASE_URL = "https://api.x.ai/v1";
 const DEFAULT_MODEL = "grok-4.7";
