@@ -41,7 +41,25 @@ Plug it into Cursor, Claude Desktop, VS Code, or any MCP-compatible coding agent
 - Node.js `>= 20`
 - An xAI API key from [console.x.ai](https://console.x.ai)
 
-### Build from source
+### Run via `npx` (no clone required)
+
+Add this directly to your MCP config file (`.cursor/mcp.json`, `claude_desktop_config.json`, or VS Code MCP settings):
+
+```json
+{
+  "mcpServers": {
+    "grok": {
+      "command": "npx",
+      "args": ["-y", "github:rm-rf-enjoyer163/grok-mcp-server"],
+      "env": {
+        "XAI_API_KEY": "xai-your-api-key"
+      }
+    }
+  }
+}
+```
+
+### Or build from source
 
 ```bash
 git clone https://github.com/rm-rf-enjoyer163/grok-mcp-server.git
@@ -50,9 +68,7 @@ npm install
 npm run build
 ```
 
-### Configure in Cursor / Claude Desktop / MCP clients
-
-Add the server to your MCP config file (for example `.cursor/mcp.json` or `claude_desktop_config.json`):
+Then point your MCP client to `dist/index.js`:
 
 ```json
 {
@@ -67,8 +83,6 @@ Add the server to your MCP config file (for example `.cursor/mcp.json` or `claud
   }
 }
 ```
-
-> Or run via `npx` once published: `"command": "npx", "args": ["-y", "grok-mcp-server"]`.
 
 ## Configuration
 
